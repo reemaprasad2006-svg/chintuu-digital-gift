@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Chintuuuu ❤️</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Georgia, serif;
+        background: linear-gradient(135deg, #fff0f5, #ffe1ec);
+        color: #5c3a45;
+        overflow-x: hidden;
+    }
+
+    .screen {
+        display: none;
+        min-height: 100vh;
+        padding: 35px 20px;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        position: relative;
+        z-index: 2;
+    }
+
+    .screen.active {
+        display: flex;
+    }
+
+    .content {
+        width: min(680px, 100%);
+    }
+
+    .big-heart {
+        font-size: 80px;
+        animation: pulse 1.5s infinite;
+    }
+
+    h1 {
+        color: #d6336c;
+        font-size: clamp(32px, 8vw, 52px);
+        margin: 10px 0;
+    }
+
+    h2 {
+        color: #d6336c;
+        font-size: clamp(26px, 6vw, 38px);
+    }
+
+    .subtitle {
+        color: #8e5a9e;
+        font-style: italic;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.92);
+        border: 2px solid #ffd0df;
+        border-radius: 24px;
+        padding: 28px 22px;
+        margin: 20px auto;
+        box-shadow: 0 10px 30px rgba(214, 51, 108, 0.12);
+        line-height: 1.8;
+        font-size: 17px;
+    }
+
+    .letter {
+        text-align: left;
+        white-space: pre-line;
+        min-height: 420px;
+    }
+
+    button {
+        border: none;
+        border-radius: 30px;
+        padding: 14px 25px;
+        margin: 10px;
+        background: #ff6f9c;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 5px 15px rgba(214, 51, 108, 0.2);
+        transition: transform 0.2s, background 0.2s;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        background: #d6336c;
+    }
+
+    .reason {
+        margin: 18px 0;
+    }
+
+    .final {
+        font-size: 22px;
+        font-weight: bold;
+        line-height: 2;
+        color: #8e5a9e;
+    }
+
+    .heart {
+        position: fixed;
+        bottom: -50px;
+        z-index: 1;
+        pointer-events: none;
+        animation: floatUp linear forwards;
+        opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+        from {
+            transform: translateY(0) rotate(0deg);
+            opacity: 0.8;
+        }
+        to {
+            transform: translateY(-115vh) rotate(25deg);
+            opacity: 0;
+        }
+    }
+
+    @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.12); }
+    }
+
+    .small {
+        font-size: 14px;
+        color: #9c6177;
+    }
+
+    @media (max-width: 500px) {
+        .card {
+            padding: 22px 17px;
+            font-size: 16px;
+        }
+
+        .letter {
+            min-height: 450px;
+        }
+
+        button {
+            width: 85%;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME -->
+<section id="welcome" class="screen active">
+    <div class="content">
+        <div class="big-heart">💗</div>
+
+        <h1>Hey Chintuuuu...</h1>
+
+        <p class="subtitle">
+            Your annoying little sister has something to say... 😌
+        </p>
+
+        <button onclick="showScreen('intro')">
+            Okay okay, show me 💌
+        </button>
+
+        <p class="small">A tiny digital gift made just for you ❤️</p>
+    </div>
+</section>
+
+
+<!-- INTRO -->
+<section id="intro" class="screen">
+    <div class="content">
+        <h2>Before you continue... 🌸</h2>
+
+        <div class="card">
+            <p>There are some things I don't say enough...</p>
+            <p>So I decided to put them here instead. ❤️</p>
+        </div>
+
+        <button onclick="showScreen('reasons')">
+            Continue ✨
+        </button>
+    </div>
+</section>
+
+
+<!-- REASONS -->
+<section id="reasons" class="screen">
+    <div class="content">
+        <h2>Things I Love About You 💕</h2>
+
+        <div class="card">
+            <div class="reason">🌸 You always know how to make everyone laugh.</div>
+            <div class="reason">💗 You are there for everyone.</div>
+            <div class="reason">😂 You make even ordinary days memorable.</div>
+            <div class="reason">
+                🫶 You are the strongest and most fearless,<br>
+                yet such a sweet and humble soul.
+            </div>
+            <div class="reason">🌷 You are simply YOU.</div>
+            <hr style="border:0;border-top:1px solid #ffd0df;">
+            <div class="reason">
+                And honestly...<br><br>
+                You've been the best sister for all of us. ❤️
+            </div>
+        </div>
+
+        <button onclick="showScreen('memories')">
+            One More Thing →
+        </button>
+    </div>
+</section>
+
+
+<!-- MEMORIES -->
+<section id="memories" class="screen">
+    <div class="content">
+        <h2>Our Little Memories 🌷</h2>
+
+        <div class="card">
+            <p>The silly conversations...</p>
+            <p>The random laughs...</p>
+            <p>The arguments over absolutely nothing 😂</p>
+            <p>The moments when we annoyed each other...</p>
+            <p>
+                And all those little moments<br>
+                that somehow became beautiful memories. ❤️
+            </p>
+        </div>
+
+        <button onclick="showScreen('letter')">
+            Read My Letter 💌
+        </button>
+    </div>
+</section>
+
+
+<!-- LETTER -->
+<section id="letter" class="screen">
+    <div class="content">
+        <h2>💌 A Letter For You</h2>
+
+        <div id="letterBox" class="card letter"></div>
+
+        <button onclick="showScreen('surprise')">
+            I Have One Last Surprise 🎁
+        </button>
+    </div>
+</section>
+
+
+<!-- SURPRISE -->
+<section id="surprise" class="screen">
+    <div class="content">
+        <div class="big-heart">🎁</div>
+
+        <h1>ONE LAST THING</h1>
+
+        <div class="card final" id="finalBox"></div>
+
+        <button onclick="showScreen('welcome')">
+            Read It Again ❤️
+        </button>
+    </div>
+</section>
+
+
+<script>
+const letterText = `Dear Chintu,
+
+I may not always say it,
+but you mean so much to me.
+
+Thank you for every laugh,
+every conversation,
+every memory,
+and for all the trauma dumping sessionsss. 😂
+
+Growing up with you has given me
+some of the best memories of my life.
+
+No matter how much we grow up,
+no matter where life takes us,
+you will always be my sister,
+my family, and someone
+I will always care about.
+
+I hope you always remember
+how special you are to me.
+
+Love you always. ❤️
+
+— Yours, momu alias REEMAAAA!! 😌`;
+
+const finalText = `No matter how old we get...
+
+No matter how far apart we are...
+
+You'll always have me.
+
+Because sisters aren't just
+family...
+
+They're forever. ❤️
+
+I LOVE YOU, CHINTUUUU! 💗`;
+
+let typingTimer;
+
+function showScreen(id) {
+    document.querySelectorAll(".screen").forEach(screen => {
+        screen.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+
+    if (id === "letter") {
+        typeText(document.getElementById("letterBox"), letterText, 0, 28);
+    }
+
+    if (id === "surprise") {
+        typeText(document.getElementById("finalBox"), finalText, 0, 45);
+    }
+
+    window.scrollTo(0, 0);
+}
+
+function typeText(element, text, index, speed) {
+    clearTimeout(typingTimer);
+    element.textContent = "";
+
+    function type() {
+        if (index <= text.length) {
+            element.textContent = text.substring(0, index);
+            index++;
+            typingTimer = setTimeout(type, speed);
+        }
+    }
+
+    type();
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+
+    const symbols = ["♥", "♡", "💗", "💕", "💖"];
+    heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+}
+
+setInterval(createHeart, 650);
+</script>
+
+</body>
+</html>
